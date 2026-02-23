@@ -1,0 +1,15 @@
+C:\Users\cajup\OneDrive\CursoItera360Kadu\Repositorio\ExercicioGITHUB\ExercicioGitIgnore\TesteIgnore\bin\Debug\net8.0\TesteIgnore.exe
+C:\Users\cajup\OneDrive\CursoItera360Kadu\Repositorio\ExercicioGITHUB\ExercicioGitIgnore\TesteIgnore\bin\Debug\net8.0\TesteIgnore.deps.json
+C:\Users\cajup\OneDrive\CursoItera360Kadu\Repositorio\ExercicioGITHUB\ExercicioGitIgnore\TesteIgnore\bin\Debug\net8.0\TesteIgnore.runtimeconfig.json
+C:\Users\cajup\OneDrive\CursoItera360Kadu\Repositorio\ExercicioGITHUB\ExercicioGitIgnore\TesteIgnore\bin\Debug\net8.0\TesteIgnore.dll
+C:\Users\cajup\OneDrive\CursoItera360Kadu\Repositorio\ExercicioGITHUB\ExercicioGitIgnore\TesteIgnore\bin\Debug\net8.0\TesteIgnore.pdb
+C:\Users\cajup\OneDrive\CursoItera360Kadu\Repositorio\ExercicioGITHUB\ExercicioGitIgnore\TesteIgnore\obj\Debug\net8.0\TesteIgnore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cajup\OneDrive\CursoItera360Kadu\Repositorio\ExercicioGITHUB\ExercicioGitIgnore\TesteIgnore\obj\Debug\net8.0\TesteIgnore.AssemblyInfoInputs.cache
+C:\Users\cajup\OneDrive\CursoItera360Kadu\Repositorio\ExercicioGITHUB\ExercicioGitIgnore\TesteIgnore\obj\Debug\net8.0\TesteIgnore.AssemblyInfo.cs
+C:\Users\cajup\OneDrive\CursoItera360Kadu\Repositorio\ExercicioGITHUB\ExercicioGitIgnore\TesteIgnore\obj\Debug\net8.0\TesteIgnore.csproj.CoreCompileInputs.cache
+C:\Users\cajup\OneDrive\CursoItera360Kadu\Repositorio\ExercicioGITHUB\ExercicioGitIgnore\TesteIgnore\obj\Debug\net8.0\TesteIgnore.sourcelink.json
+C:\Users\cajup\OneDrive\CursoItera360Kadu\Repositorio\ExercicioGITHUB\ExercicioGitIgnore\TesteIgnore\obj\Debug\net8.0\TesteIgnore.dll
+C:\Users\cajup\OneDrive\CursoItera360Kadu\Repositorio\ExercicioGITHUB\ExercicioGitIgnore\TesteIgnore\obj\Debug\net8.0\refint\TesteIgnore.dll
+C:\Users\cajup\OneDrive\CursoItera360Kadu\Repositorio\ExercicioGITHUB\ExercicioGitIgnore\TesteIgnore\obj\Debug\net8.0\TesteIgnore.pdb
+C:\Users\cajup\OneDrive\CursoItera360Kadu\Repositorio\ExercicioGITHUB\ExercicioGitIgnore\TesteIgnore\obj\Debug\net8.0\TesteIgnore.genruntimeconfig.cache
+C:\Users\cajup\OneDrive\CursoItera360Kadu\Repositorio\ExercicioGITHUB\ExercicioGitIgnore\TesteIgnore\obj\Debug\net8.0\ref\TesteIgnore.dll
